@@ -2,9 +2,10 @@
   "id": "nomemes-homebrew",
   "title": "Lemur's Balance Patch",
   "version": "1.0.11",
-    "esmodules": [
+  "esmodules": [
     "scripts/brew.js",
     "scripts/guns.js",
+    "scripts/animist.js",
     "scripts/tactics-ui.js"
   ],
   "styles": [
